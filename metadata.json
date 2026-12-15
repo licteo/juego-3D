@@ -1,0 +1,6 @@
+{
+  "name": "Ruta Abierta 3D",
+  "description": "Simulador de vida y exploración en mundo abierto 3D con conducción de moto y volqueta, entregas de suministros, gestión de energía y cámara en 1ª y 3ª persona.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
